@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<n1:AuditFile xmlns:n1="urn:OECD:StandardAuditFile-Taxation/2.00" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:OECD:StandardAuditFile-Taxation/2.00 SAF-T_Schema_v_2.00.xsd">
+	<n1:Header>
+		<n1:AuditFileVersion>001</n1:AuditFileVersion> <!-- gl-cor:uniqueID -->
+		<!-- The AuditFileVersion is defined as "Identification of the Standard Audit File SAF-T version being used". This should actually not be necessary, as the schemaLocation should give that away. There is no direct counterpart to the gl-cor:uniqueID; SAF-T's HeaderComment could store it. -->
+		<n1:AuditFileCountry>AU</n1:AuditFileCountry> <!-- gl-bus:organizationAddressCountry TRANSORMATION --><!-- AuditFileCountry is defined as "Two-letter country code according to ISO 3166-1 alpha 2 standard. Example NL for the Netherlands." While the definition is ambiguous, it is the audit file version's country, not the country of record for the data. Again, this should be derived from the schema, not the instance document.
+		<n1:AuditFileDateCreated>2005-10-28</n1:AuditFileDateCreated> <!-- gl-cor:creationDate -->
+		<n1:SoftwareCompanyName>MYOB</n1:SoftwareCompanyName> <!-- gl-bus:sourceApplication -->
+		<n1:SoftwareID>aaa</n1:SoftwareID> <!-- ??? -->
+		<!-- XBRL GL does not have a specific field for parsing out Company/Software/Version. Few export files contain this information to be automatically created; to some degree it is no one's business as long as the data is correct. -->
+		<n1:SoftwareVersion>aaa</n1:SoftwareVersion> <!-- ??? -->
+		<!-- See above - not in XBRL GL or in a typical export file -->
+		<n1:Company>
+			<n1:RegistrationNumber>99 666 666 999</n1:RegistrationNumber> <!-- gl-bus:organizationIdentifier -->
+			<n1:Name>New Company Trading</n1:Name> <!-- gl-bus:organizationIdentifier -->
+			<n1:Address>
+				<n1:StreetName>P O Box 1000</n1:StreetName> <!-- gl-bus:organizationAddressStreet -->
+				<n1:City>BRISBANE</n1:City> <!-- gl-bus:organizationAddressCity -->
+				<n1:PostalCode>2001</n1:PostalCode> <!-- gl-bus:organizationAddressZipOrPostalCode -->
+				<n1:Region>QLD</n1:Region> <!-- gl-bus:organizationAddressStateOrProvince -->
+				<n1:Country>AU</n1:Country> <!-- gl-bus:organizationAddressCountry TRANSORMATION -->
+			</n1:Address>
+			<n1:Contact>
+				<n1:ContactPerson>
+					<!-- ??? -->
+					<n1:FirstName>aaa</n1:FirstName>
+					<n1:LastName>aaa</n1:LastName>
+				</n1:ContactPerson>
+				<!-- A once a year tax export file may require a contact person, but typically a batch of data would not have that ... for privacy reasons if nothing else.--> 
+				<n1:Telephone>(07) 3322 2222</n1:Telephone> <!-- gl-bus:phoneNumber -->
+				<n1:Email>sales@newcompany.com.au</n1:Email> <!-- gl-bus:entityEmailAddress -->
+				<n1:Website>www.newcompany.com.au</n1:Website> <!-- gl-bus:webSiteURL -->
+			</n1:Contact>
+		</n1:Company>
+		<n1:DefaultCurrencyCode>AUD</n1:DefaultCurrencyCode> <!-- gl-muc:defaultCurrency TRANSFORMATION -->
+		<n1:SelectionCriteria>
+			<n1:SelectionStartDate>2005-10-14</n1:SelectionStartDate> <!-- gl-cor:periodCoveredStart -->
+			<n1:SelectionEndDate>2005-10-14</n1:SelectionEndDate> <!-- gl-cor:periodCoveredEnd -->
+		</n1:SelectionCriteria>
+		<n1:HeaderComment>A listing of invoices for GST instance document</n1:HeaderComment> <!-- gl-cor:entriesCommen -->
+		<n1:TaxAccountingBasis>aaa</n1:TaxAccountingBasis> <!-- ??? -->
+	</n1:Header>
+	<n1:MasterFiles>
+		<n1:Customers>
+			<n1:Customer>
+				<!-- gl-cor:identifierReference[/gl-cor:identifierType = "C"] -->
+				<n1:Name>Joe's Materials</n1:Name> <!-- gl-cor:identifierDescription -->
+				<n1:Address>
+					<n1:StreetName>P O Box 9666</n1:StreetName> <!-- gl-bus:identifierStreet -->
+					<n1:City>SYDNEY</n1:City> <!-- gl-bus:identifierCity -->
+					<n1:PostalCode>2001</n1:PostalCode> <!-- gl-bus:identifierZipOrPostalCode -->
+					<n1:Country>AU</n1:Country> <!-- gl-bus:identifierCountry TRANSORMATION -->
+				</n1:Address>
+				<n1:CustomerID>Joe's Materials</n1:CustomerID>
+			</n1:Customer>
+		</n1:Customers>
+	</n1:MasterFiles>
+	<n1:SourceDocuments>
+		<n1:SalesInvoices>
+			<n1:NumberOfEntries>3</n1:NumberOfEntries> <!-- count(gl-cor:entryHeader) -->
+			<n1:TotalDebit>0</n1:TotalDebit> <!-- ??? -->
+			<n1:TotalCredit>0</n1:TotalCredit> <!-- ??? -->
+			<!-- As these can be calculated, it can be part of the conversion process. XBRL GL by its philosophy stays away from storing calculated fields. See http://www.xbrl.org/GLWGNotes/XBRL-GL-WGN-FAQ-2007-08-01.htm
+-->
+			<n1:Invoice>
+				<n1:InvoiceNo>2</n1:InvoiceNo> <!-- gl-cor:documentNumber -->
+				<n1:CustomerInfo>
+					<n1:CustomerID>Joe's Materials</n1:CustomerID> <!-- n1:CustomerID -->
+					<n1:BillingAddress>
+						<n1:StreetName>P O Box 9666</n1:StreetName> <!-- gl-bus:identifierStreet -->
+						<n1:City>SYDNEY</n1:City> <!-- gl-bus:identifierCity -->
+						<n1:PostalCode>2001</n1:PostalCode> <!-- gl-bus:identifierZipOrPostalCode -->
+						<n1:Country>AU</n1:Country> <!-- gl-bus:identifierCountry TRANSORMATION -->
+					</n1:BillingAddress>
+				</n1:CustomerInfo>
+				<n1:InvoiceDate>2005-10-14</n1:InvoiceDate><!-- gl-cor:documentDate -->
+				<n1:GLPostingDate>2005-10-14</n1:GLPostingDate><!-- gl-cor:postingDate -->
+				<n1:Line>
+					<n1:UnitPrice>0</n1:UnitPrice>
+					<n1:TaxPointDate></n1:TaxPointDate>
+					<n1:Description></n1:Description>
+					<n1:InvoiceLineAmount>
+						<n1:Amount>0</n1:Amount>
+					</n1:InvoiceLineAmount>
+					<n1:DebitCreditIndicator>C</n1:DebitCreditIndicator>
+				</n1:Line>
+			</n1:Invoice>
+		</n1:SalesInvoices>
+	</n1:SourceDocuments>
+</n1:AuditFile>
