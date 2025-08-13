@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xbrli:xbrl xmlns:xbrli="http://www.xbrl.org/2003/instance">
+
+
+
+
+
+<xbrli:context id="c1"><xbrli:entity><xbrli:identifier scheme="http://www.aicpa.org">BU01</xbrli:identifier></xbrli:entity><xbrli:period><xbrli:instant>2023-01-15</xbrli:instant></xbrli:period></xbrli:context><gl-cor:entryHeader contextRef="c1"><gl-cor:entryNumber>JE001</gl-cor:entryNumber><gl-cor:entryComment>Header Desc</gl-cor:entryComment><gl-cor:enteredDate>2023-01-16</gl-cor:enteredDate><gl-cor:enteredBy>user1</gl-cor:enteredBy></gl-cor:entryHeader><gl-cor:entryDetail contextRef="c1"><gl-cor:lineNumber>1</gl-cor:lineNumber><gl-cor:detailComment>Line Desc</gl-cor:detailComment><gl-cor:amount>100.00</gl-cor:amount><gl-cor:debitCreditCode>D</gl-cor:debitCreditCode><gl-cor:account><gl-cor:accountMainID>100100</gl-cor:accountMainID><gl-cor:accountSubID /></gl-cor:account></gl-cor:entryDetail></xbrli:xbrl>
